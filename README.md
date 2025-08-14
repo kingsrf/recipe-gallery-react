@@ -1,70 +1,59 @@
-# Getting Started with Create React App
+# Recipe Gallery (React)
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A simple interactive React application showcasing a recipe gallery. Users can browse through recipe images with "Next" and "Previous" buttons. This project demonstrates React state management and dynamic UI updates.
 
-## Available Scripts
+## Features
 
-In the project directory, you can run:
+- Displays a gallery of recipe images with descriptions
+- Navigate through images using **Next** and **Previous** buttons
+- Prevents navigation beyond the first or last image
+- Built with React functional components and hooks
+- Includes unit tests for normal and edge cases
 
-### `npm start`
+## Demo
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+> Images are loaded from direct browser URLs
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
 
-### `npm test`
+## Installation
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+1. Clone the repository
+```bash
+git clone < url-repo >
+cd recipe-gallery
 
-### `npm run build`
+2. Install dependencies
+    npm install
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+3. Start the development server
+    npm start
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+The app will run at http://localhost:3000.
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+Run unit tests using:
+    npm test
+```
 
-### `npm run eject`
+* This project includes tests for:
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+    Rendering images and descriptions correctly
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+    Navigating with Next/Previous buttons
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+    Edge cases like first/last image button disabling
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+* Technologies Used
 
-## Learn More
+    React
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+    React Hooks (useState)
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+    React Testing Library & Jest
 
-### Code Splitting
+    JavaScript (ES6+)
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+* Notes
 
-### Analyzing the Bundle Size
+    The images are referenced via direct URLs, so make sure the links remain active.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+    You can replace any image URL in imageList.js with your preferred recipe image.
